@@ -1,0 +1,9 @@
+{
+  "name": "codex-pet-registry",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Solana-first AI Agent + Web3 native pet protocol for Codex pets.",
+  "scripts": {
+    "verify:gates": "node scripts/verify-gates.js"
+  }
+}

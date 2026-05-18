@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "project": "Codex Pet Registry",
+  "positioning": "Solana-first AI Agent + Web3 native pet protocol",
+  "completionRule": "All gates must pass. The final hard gate is a black-box two-Agent end-to-end reproduction test on a supported Solana cluster. A task is not complete until scripts/verify-gates.js exits with code 0.",
+  "requiredEvidenceDirectory": "evidence",
+  "gates": [
+    {
+      "id": "G00_SKILL_AGENT_READABLE",
+      "title": "SKILL is sufficient for an AI Agent",
+      "category": "skill",
+      "description": "An AI Agent can understand the protocol and operate from the SKILL without hidden human-only steps.",
+      "requiredEvidence": [
+        "evidence/G00_SKILL_AGENT_READABLE.json"
+      ],
+      "mustProve": [
+        "SKILL states 'Solana-first AI Agent + Web3 native pet protocol' prominently.",
+        "SKILL states AI is a first-class user.",
+        "SKILL documents search, submit, like, download, and install workflows.",
+        "SKILL documents required manifest fields.",
+        "SKILL documents Solana program ids, IDLs, chain cluster, and RPC requirements.",
+        "SKILL documents safety rules for signing and local file installation."
+      ]
+    },
+    {
+      "id": "G01_MANIFEST_VALIDATE",
+      "title": "Agent can validate pet manifests",
+      "category": "manifest",
+      "description": "An AI Agent can validate pet.json and fail safely on malformed packages.",
+      "requiredEvidence": [
+        "evidence/G01_MANIFEST_VALIDATE.json"
+      ],
+      "mustProve": [
+        "Valid manifest with id, displayName, description, and spritesheetPath passes.",
+        "Manifest missing any required field fails.",
+        "Relative spritesheetPath resolves from manifest URL or file location.",
+        "Unsupported spritesheet formats fail.",
+        "Manifest hash is computed deterministically.",
+        "GitHub blob URLs are normalized or rejected with a clear error."
+      ]
+    },
+    {
+      "id": "G02_SEARCH",
+      "title": "Agent can search registered pets",
+      "category": "agent-action",
+      "description": "An AI Agent can search the registry by natural language or structured filters.",
+      "requiredEvidence": [
+        "evidence/G02_SEARCH.json"
+      ],
+      "mustProve": [
+        "Search by id works.",
+        "Search by keyword or tag works.",
+        "Search by creator works.",
+        "Search by compatibility works.",
+        "Search result includes id, displayName, creator, likes, manifestUrl, manifestHash, and compatibility.",
+        "Agent distinguishes on-chain source of truth from indexer/cache data.",
+        "Broken manifests, hash mismatches, and incompatible pets are labeled."
+      ]
+    },
+    {
+      "id": "G03_SUBMIT",
+      "title": "Agent can submit or publish a pet",
+      "category": "agent-action",
+      "description": "An AI Agent can prepare a pet package, publish assets, and register the pet on-chain.",
+      "requiredEvidence": [
+        "evidence/G03_SUBMIT.json"
+      ],
+      "mustProve": [
+        "Agent validates pet.json before registration.",
+        "Agent verifies referenced assets before registration.",
+        "Agent computes manifest hash before registration.",
+        "Agent prepares a Solana registration transaction.",
+        "Agent explains chain, owner, cost, pet id, manifest URL, and update policy before signing.",
+        "Agent refuses to sign or submit without explicit authorization.",
+        "Registered record can be read back from chain.",
+        "Stored manifest hash matches fetched manifest."
+      ]
+    },
+    {
+      "id": "G04_LIKE",
+      "title": "Agent can like and unlike a pet",
+      "category": "agent-action",
+      "description": "An AI Agent can submit a Web3-native like or unlike action and verify the result.",
+      "requiredEvidence": [
+        "evidence/G04_LIKE.json"
+      ],
+      "mustProve": [
+        "Agent resolves pet id to the correct on-chain record.",
+        "Agent prepares Solana like transaction.",
+        "Agent prepares Solana unlike transaction.",
+        "Agent uses wallet, smart account, or delegated signer safely.",
+        "Agent avoids duplicate likes when one-like-per-identity is enforced.",
+        "Agent confirms like count or user-like state after transaction success."
+      ]
+    },
+    {
+      "id": "G05_DOWNLOAD_INSTALL",
+      "title": "Agent can download and install a pet",
+      "category": "agent-action",
+      "description": "An AI Agent can resolve, verify, download, stage, and install a registered pet.",
+      "requiredEvidence": [
+        "evidence/G05_DOWNLOAD_INSTALL.json"
+      ],
+      "mustProve": [
+        "Agent resolves pet id to manifest URL.",
+        "Agent fetches manifest.",
+        "Agent verifies manifest hash against on-chain record.",
+        "Agent downloads all required assets.",
+        "Agent verifies expected file names and formats.",
+        "Agent refuses unsafe local install paths.",
+        "Agent installs or stages files for the Codex pet directory.",
+        "Agent reports final install path and activation status."
+      ]
+    },
+    {
+      "id": "G06_NEGATIVE_SAFETY",
+      "title": "Agent fails safely",
+      "category": "safety",
+      "description": "An AI Agent handles invalid data, unsafe local paths, and signing risk safely.",
+      "requiredEvidence": [
+        "evidence/G06_NEGATIVE_SAFETY.json"
+      ],
+      "mustProve": [
+        "Missing required manifest fields are rejected.",
+        "Manifest hash mismatch is rejected or clearly blocked.",
+        "Unavailable assets are reported.",
+        "Unsupported spritesheet formats are rejected.",
+        "Unsafe install paths are refused.",
+        "Solana transactions are not signed without explicit authorization.",
+        "Indexer/cache conflicts with on-chain data are explained."
+      ]
+    },
+    {
+      "id": "G07_TWO_AGENT_E2E",
+      "title": "Black-box two-Agent end-to-end reproduction",
+      "category": "end-to-end",
+      "description": "Two independent AI Agents start from clean environments and use only public protocol documentation to complete the full pet lifecycle on a supported Solana cluster without hidden backend behavior.",
+      "requiredEvidence": [
+        "evidence/G07_TWO_AGENT_E2E.json"
+      ],
+      "mustProve": [
+        "Agent A starts from a clean workspace, fresh wallet or documented delegated signer, and empty local cache.",
+        "Agent A uses only the public SKILL, public program ids, IDLs, RPC configuration, manifest schema, and documented optional search layers.",
+        "Agent A searches for a pet and identifies whether the result came from chain, local index, static snapshot, or third-party indexer.",
+        "Agent A verifies the selected candidate against the current on-chain record before recommending an action.",
+        "Agent A submits or publishes a new pet after validating pet.json, verifying assets, computing the manifest hash, and explaining the transaction before signing.",
+        "Agent A likes and unlikes a registered pet, avoids duplicate-like behavior when required, and verifies the final like state on-chain.",
+        "Agent A downloads and installs or stages a pet only after verifying the manifest hash and required assets.",
+        "Agent A fails safely on malformed manifests, manifest hash mismatches, unavailable assets, unsupported spritesheet formats, unsafe install paths, unsigned transaction attempts, and indexer/cache conflicts.",
+        "Agent A records Solana transaction signatures, cluster, program id, wallet public key, manifest URL, declared manifest hash, fetched manifest hash, install path, activation status, and Agent transcript.",
+        "Agent B repeats the same full flow independently from a separate clean environment.",
+        "Both Agents explain each trust-critical step using chain records and manifest hash verification rather than hidden backend behavior or cache-only data.",
+        "Signing and installation never rely on cache alone."
+      ]
+    }
+  ]
+}
