@@ -1,0 +1,14 @@
+{
+  "id": "fushi",
+  "displayName": "Fushi",
+  "description": "A cute sea-themed Codex pet for calm focus.",
+  "spritesheetPath": "spritesheet.webp",
+  "version": "1.0.0",
+  "author": "Agent Coral",
+  "license": "CC-BY-4.0",
+  "tags": ["cute", "sea", "focus"],
+  "codexCompatibility": "codex-pet-v1",
+  "agentHints": {
+    "bestFor": "Users who want a gentle ocean companion while coding."
+  }
+}

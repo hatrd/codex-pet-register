@@ -1,0 +1,57 @@
+{
+  "gateId": "G00_SKILL_AGENT_READABLE",
+  "status": "pass",
+  "proofs": [
+    {
+      "id": "positioning",
+      "status": "pass",
+      "description": "SKILL prominently states the Solana-first AI Agent + Web3 native pet protocol positioning.",
+      "artifacts": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "ai-first-user",
+      "status": "pass",
+      "description": "SKILL states that AI is a first-class protocol user.",
+      "artifacts": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "workflows",
+      "status": "pass",
+      "description": "SKILL documents search, submit, like, download, and install workflows.",
+      "artifacts": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "manifest-fields",
+      "status": "pass",
+      "description": "SKILL and schema document required manifest fields.",
+      "artifacts": [
+        "SKILL.md",
+        "protocol/manifest.schema.json"
+      ]
+    },
+    {
+      "id": "solana-config",
+      "status": "pass",
+      "description": "SKILL documents cluster, RPC, program id, and IDL path.",
+      "artifacts": [
+        "SKILL.md",
+        "protocol/idl/codex_pet_registry.json"
+      ]
+    },
+    {
+      "id": "safety-rules",
+      "status": "pass",
+      "description": "SKILL documents signing and local installation safety rules.",
+      "artifacts": [
+        "SKILL.md",
+        "reports/protocol-demo-report.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules/
+target/
+program/target/
+artifacts/
+data/
+.codex-pets/
+
+*.log
+*.tmp
+
+.env
+.env.*
+*.keypair.json
+id.json
+
+DUMP/

@@ -1,0 +1,24 @@
+{
+  "status": "source-check-pass-build-blocked-in-sandbox",
+  "reason": "The native Solana program source and JavaScript client are implemented. cargo check passes with a local Rust toolchain. cargo-build-sbf cannot install or prepare platform-tools from this sandboxed session on Windows; it fails with os error 1314: the client does not have the required privilege.",
+  "programSource": "program/src/lib.rs",
+  "cargoManifest": "program/Cargo.toml",
+  "buildCommand": "powershell -ExecutionPolicy Bypass -File scripts/build-program.ps1",
+  "deployCommand": "powershell -ExecutionPolicy Bypass -File scripts/deploy-program.ps1",
+  "registerCommand": "powershell -ExecutionPolicy Bypass -File scripts/register-fushi-on-chain.ps1 -ProgramId <DEPLOYED_PROGRAM_ID>",
+  "implementedInstructions": [
+    "register_pet",
+    "like_pet",
+    "unlike_pet"
+  ],
+  "implementedAccounts": [
+    "PetRecord PDA: [\"pet\", petId]",
+    "LikeRecord PDA: [\"like\", petId, liker]"
+  ],
+  "clientCommands": [
+    "node src/cli.js chain:register <manifestUrl> --program-id <id> --yes",
+    "node src/cli.js chain:info <petId> --program-id <id>",
+    "node src/cli.js chain:like <petId> --program-id <id> --yes",
+    "node src/cli.js chain:unlike <petId> --program-id <id> --yes"
+  ]
+}

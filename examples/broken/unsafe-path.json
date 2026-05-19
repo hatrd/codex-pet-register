@@ -1,0 +1,7 @@
+{
+  "id": "broken-path",
+  "displayName": "Broken Path",
+  "description": "Tries to escape the package root.",
+  "spritesheetPath": "../secret.webp",
+  "codexCompatibility": "codex-pet-v1"
+}

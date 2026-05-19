@@ -1,0 +1,7 @@
+{
+  "id": "broken-format",
+  "displayName": "Broken Format",
+  "description": "Uses an unsupported spritesheet format.",
+  "spritesheetPath": "spritesheet.txt",
+  "codexCompatibility": "codex-pet-v1"
+}

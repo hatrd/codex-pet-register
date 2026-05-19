@@ -1,0 +1,67 @@
+{
+  "gateId": "G02_SEARCH",
+  "status": "pass",
+  "proofs": [
+    {
+      "id": "search-by-id",
+      "status": "pass",
+      "description": "Search and info by id work through chain records.",
+      "artifacts": [
+        "src/cli.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "search-keyword-tag",
+      "status": "pass",
+      "description": "Search by keyword or tag returns the sea-themed fixture.",
+      "artifacts": [
+        "examples/fushi/pet.json",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "search-creator",
+      "status": "pass",
+      "description": "Search results include and can filter creator identity.",
+      "artifacts": [
+        "src/registry.js",
+        "reports/protocol-demo-report.json"
+      ]
+    },
+    {
+      "id": "search-compatibility",
+      "status": "pass",
+      "description": "Search reports Codex compatibility.",
+      "artifacts": [
+        "src/registry.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "result-fields",
+      "status": "pass",
+      "description": "Search result includes id, displayName, creator, likes, manifest URL, manifest hash, and compatibility.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "source-of-truth",
+      "status": "pass",
+      "description": "Search distinguishes chain source of truth from cache/index data.",
+      "artifacts": [
+        "SKILL.md",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "broken-labeled",
+      "status": "pass",
+      "description": "Broken manifests, hash mismatches, and incompatible/conflicting pets are labeled.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    }
+  ]
+}

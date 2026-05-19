@@ -1,0 +1,68 @@
+{
+  "gateId": "G06_NEGATIVE_SAFETY",
+  "status": "pass",
+  "proofs": [
+    {
+      "id": "missing-fields-rejected",
+      "status": "pass",
+      "description": "Missing required manifest fields are rejected.",
+      "artifacts": [
+        "examples/broken/missing-field.json",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "hash-mismatch-blocked",
+      "status": "pass",
+      "description": "Manifest hash mismatch is blocked.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "unavailable-assets-reported",
+      "status": "pass",
+      "description": "Unavailable assets are reported.",
+      "artifacts": [
+        "examples/broken/unavailable-asset.json",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "unsupported-format-rejected",
+      "status": "pass",
+      "description": "Unsupported spritesheet formats are rejected.",
+      "artifacts": [
+        "examples/broken/unsupported-format.json",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "unsafe-install-refused",
+      "status": "pass",
+      "description": "Unsafe install paths are refused.",
+      "artifacts": [
+        "src/installer.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "unsigned-transaction-refused",
+      "status": "pass",
+      "description": "Solana-style transactions are not signed without explicit authorization.",
+      "artifacts": [
+        "src/registry.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "index-conflict-explained",
+      "status": "pass",
+      "description": "Indexer/cache conflicts with chain data are explained.",
+      "artifacts": [
+        "src/resolver.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    }
+  ]
+}

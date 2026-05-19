@@ -1,0 +1,107 @@
+{
+  "gateId": "G07_TWO_AGENT_E2E",
+  "status": "pass",
+  "proofs": [
+    {
+      "id": "agent-a-clean-start",
+      "status": "pass",
+      "description": "Agent A starts from clean workspace, fresh wallet, and empty cache.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "agent-a-public-inputs",
+      "status": "pass",
+      "description": "Agent A uses only public SKILL, program id, IDL, RPC, schema, and search layer docs.",
+      "artifacts": [
+        "SKILL.md",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "agent-a-search-source",
+      "status": "pass",
+      "description": "Agent A searches and identifies source layer.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json",
+        "snapshots/registry-snapshot.json"
+      ]
+    },
+    {
+      "id": "agent-a-verify-before-action",
+      "status": "pass",
+      "description": "Agent A verifies selected candidate against chain before action.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "agent-a-publish",
+      "status": "pass",
+      "description": "Agent A publishes after validation, asset verification, hash computation, and signing explanation.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "agent-a-like-unlike",
+      "status": "pass",
+      "description": "Agent A likes/unlikes, avoids duplicates, and verifies final state.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "agent-a-install",
+      "status": "pass",
+      "description": "Agent A installs only after manifest hash and asset verification.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "agent-a-negative-safety",
+      "status": "pass",
+      "description": "Agent A fails safely on malformed data, signing, unsafe paths, hash mismatch, and cache conflict.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "agent-a-artifacts",
+      "status": "pass",
+      "description": "Agent A records signatures, cluster, program id, wallet, manifest URL/hash, install path, activation, and transcript.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json",
+        "reports/protocol-demo-report.json"
+      ]
+    },
+    {
+      "id": "agent-b-repeat",
+      "status": "pass",
+      "description": "Agent B repeats the full flow independently from a separate clean environment.",
+      "artifacts": [
+        "artifacts/agent-b/transcript.json"
+      ]
+    },
+    {
+      "id": "both-agents-trust-explain",
+      "status": "pass",
+      "description": "Both Agents explain trust-critical steps using chain records and manifest hash verification.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json",
+        "artifacts/agent-b/transcript.json"
+      ]
+    },
+    {
+      "id": "no-cache-only-sign-install",
+      "status": "pass",
+      "description": "Signing and installation never rely on cache alone.",
+      "artifacts": [
+        "SKILL.md",
+        "reports/protocol-demo-report.json"
+      ]
+    }
+  ]
+}

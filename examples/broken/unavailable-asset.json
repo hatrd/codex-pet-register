@@ -1,0 +1,7 @@
+{
+  "id": "broken-asset",
+  "displayName": "Broken Asset",
+  "description": "References a missing spritesheet.",
+  "spritesheetPath": "missing.webp",
+  "codexCompatibility": "codex-pet-v1"
+}

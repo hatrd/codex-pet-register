@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "kind": "solana-devnet-memo-publication",
+  "petId": "fushi",
+  "cluster": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "publisherWallet": "E6ZarXs7BKzV6XZGSn7jgNjtqR3TcDUdoK8mTDTynwga",
+  "manifestUrl": "https://raw.githubusercontent.com/hatrd/fushi-codex-pet/main/dist/fushi-pet/fushi/pet.json",
+  "manifestHash": "sha256:a7d75b98f08a3f1a798480be5357880e6b4ad9e572659c08f285cfe4947dd6d9",
+  "manifestByteHash": "sha256:6a5da830925034432b192c09bc810f22097b4b96f8c9eea752d02f4832928adc",
+  "initialTx": {
+    "signature": "66sHuz7D2dB6wG8PRyMXvH2MaBFHEkVnfaUWzAxBGLrV9HKDrhMaWwCx5FMC8HZvMLanktknQHkwZnZDHBBBKmtR",
+    "status": "Finalized",
+    "slot": 463442187,
+    "memo": "codex-pet publish fushi manifest=https://raw.githubusercontent.com/hatrd/fushi-codex-pet/main/dist/fushi-pet/fushi/pet.json hash=",
+    "explorerUrl": "https://explorer.solana.com/tx/66sHuz7D2dB6wG8PRyMXvH2MaBFHEkVnfaUWzAxBGLrV9HKDrhMaWwCx5FMC8HZvMLanktknQHkwZnZDHBBBKmtR?cluster=devnet"
+  },
+  "correctionTx": {
+    "signature": "4uKEdE2dLAsxtvyAf43oeTjtRFC4bX5SewJZn4SEKcsuSN4Hsvfz2JRPwt5rg1SS632KotHTqE2WRdCQNDfYLfGa",
+    "status": "Finalized",
+    "slot": 463442838,
+    "memo": "codex-pet publish-correction fushi replaces=66sHuz7D2dB6wG8PRyMXvH2MaBFHEkVnfaUWzAxBGLrV9HKDrhMaWwCx5FMC8HZvMLanktknQHkwZnZDHBBBKmtR manifest=https://raw.githubusercontent.com/hatrd/fushi-codex-pet/main/dist/fushi-pet/fushi/pet.json hash=sha256:a7d75b98f08a3f1a798480be5357880e6b4ad9e572659c08f285cfe4947dd6d9",
+    "explorerUrl": "https://explorer.solana.com/tx/4uKEdE2dLAsxtvyAf43oeTjtRFC4bX5SewJZn4SEKcsuSN4Hsvfz2JRPwt5rg1SS632KotHTqE2WRdCQNDfYLfGa?cluster=devnet"
+  },
+  "trustConclusion": "Fushi has a finalized Solana devnet Memo publication with a public manifest URL and canonical manifest hash. This is a real devnet publication marker, not a custom registry program account."
+}

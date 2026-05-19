@@ -1,0 +1,77 @@
+{
+  "gateId": "G05_DOWNLOAD_INSTALL",
+  "status": "pass",
+  "proofs": [
+    {
+      "id": "resolve-to-manifest-url",
+      "status": "pass",
+      "description": "Agent resolves pet id to manifest URL.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "fetch-manifest",
+      "status": "pass",
+      "description": "Agent fetches manifest from the verified URL.",
+      "artifacts": [
+        "src/resolver.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "verify-manifest-hash",
+      "status": "pass",
+      "description": "Agent verifies manifest hash against chain record.",
+      "artifacts": [
+        "src/resolver.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "download-assets",
+      "status": "pass",
+      "description": "Agent downloads required assets.",
+      "artifacts": [
+        "src/installer.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "verify-file-names-formats",
+      "status": "pass",
+      "description": "Agent verifies expected file names and supported formats.",
+      "artifacts": [
+        "src/manifest.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "refuse-unsafe-install",
+      "status": "pass",
+      "description": "Agent refuses unsafe local install paths.",
+      "artifacts": [
+        "src/installer.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "install-stage-files",
+      "status": "pass",
+      "description": "Agent installs or stages files for the Codex pet directory.",
+      "artifacts": [
+        "src/installer.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "install-stage-report",
+      "status": "pass",
+      "description": "Agent reports final install path and activation status.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json",
+        "reports/protocol-demo-report.json"
+      ]
+    }
+  ]
+}

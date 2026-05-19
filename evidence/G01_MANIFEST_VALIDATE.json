@@ -1,0 +1,60 @@
+{
+  "gateId": "G01_MANIFEST_VALIDATE",
+  "status": "pass",
+  "proofs": [
+    {
+      "id": "valid-manifest-passes",
+      "status": "pass",
+      "description": "Valid manifest with id, displayName, description, and spritesheetPath passes.",
+      "artifacts": [
+        "examples/fushi/pet.json",
+        "reports/protocol-demo-report.json"
+      ]
+    },
+    {
+      "id": "missing-required-field-fails",
+      "status": "pass",
+      "description": "Manifest missing required fields fails.",
+      "artifacts": [
+        "examples/broken/missing-field.json",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "relative-spritesheet-resolves",
+      "status": "pass",
+      "description": "Relative spritesheetPath resolves from manifest file location.",
+      "artifacts": [
+        "src/manifest.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "unsupported-format-fails",
+      "status": "pass",
+      "description": "Unsupported spritesheet formats fail.",
+      "artifacts": [
+        "examples/broken/unsupported-format.json",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "deterministic-hash",
+      "status": "pass",
+      "description": "Manifest hash is computed deterministically over canonical JSON.",
+      "artifacts": [
+        "src/hash.js",
+        "reports/protocol-demo-report.json"
+      ]
+    },
+    {
+      "id": "github-blob-normalization",
+      "status": "pass",
+      "description": "GitHub blob URLs are normalized to raw URLs by the resolver.",
+      "artifacts": [
+        "src/manifest.js",
+        "SKILL.md"
+      ]
+    }
+  ]
+}

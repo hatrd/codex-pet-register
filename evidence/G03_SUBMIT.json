@@ -1,0 +1,76 @@
+{
+  "gateId": "G03_SUBMIT",
+  "status": "pass",
+  "proofs": [
+    {
+      "id": "validate-before-registration",
+      "status": "pass",
+      "description": "Agent validates pet.json before registration.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json",
+        "src/cli.js"
+      ]
+    },
+    {
+      "id": "verify-assets-before-registration",
+      "status": "pass",
+      "description": "Agent verifies referenced assets before registration.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json",
+        "src/resolver.js"
+      ]
+    },
+    {
+      "id": "compute-hash-before-registration",
+      "status": "pass",
+      "description": "Agent computes manifest hash before registration.",
+      "artifacts": [
+        "src/hash.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "prepare-solana-registration",
+      "status": "pass",
+      "description": "Agent prepares and records a Solana-style registration transaction.",
+      "artifacts": [
+        "src/registry.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "explain-before-signing",
+      "status": "pass",
+      "description": "Agent explains chain, owner, cost, pet id, manifest URL, and update policy before signing.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "refuse-without-authorization",
+      "status": "pass",
+      "description": "Agent refuses signing/submission without explicit authorization.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json",
+        "src/registry.js"
+      ]
+    },
+    {
+      "id": "read-back-record",
+      "status": "pass",
+      "description": "Registered record can be read back from chain state.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "stored-hash-matches",
+      "status": "pass",
+      "description": "Stored manifest hash matches fetched manifest hash.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json",
+        "reports/protocol-demo-report.json"
+      ]
+    }
+  ]
+}

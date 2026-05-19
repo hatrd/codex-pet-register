@@ -1,0 +1,20 @@
+{
+  "source": "static-snapshot",
+  "generatedAt": "2026-05-18T14:25:47.016Z",
+  "records": [
+    {
+      "id": "fushi",
+      "displayName": "Fushi",
+      "creator": "AgentWalletA111111111111111111111111111111",
+      "likes": 0,
+      "manifestUrl": "file:///D:/coding/codex-pet-rate/examples/fushi/pet.json",
+      "manifestHash": "sha256:2c221fc280b957849d57dd1db05aea78b6989ee8eb3d9e1af6a2b993d05885ec",
+      "compatibility": "codex-pet-v1",
+      "tags": [
+        "cute",
+        "sea",
+        "focus"
+      ]
+    }
+  ]
+}

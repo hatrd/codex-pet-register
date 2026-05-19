@@ -3,7 +3,19 @@
   "private": true,
   "version": "0.0.0",
   "description": "Solana-first AI Agent + Web3 native pet protocol for Codex pets.",
+  "bin": {
+    "codex-pet": "src/cli.js"
+  },
   "scripts": {
+    "codex-pet": "node src/cli.js",
+    "demo": "node tests/run-protocol-demo.js",
+    "build:program": "powershell -ExecutionPolicy Bypass -File scripts/build-program.ps1",
+    "deploy:program": "powershell -ExecutionPolicy Bypass -File scripts/deploy-program.ps1",
+    "test": "node tests/run-protocol-demo.js",
     "verify:gates": "node scripts/verify-gates.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0"
   }
 }

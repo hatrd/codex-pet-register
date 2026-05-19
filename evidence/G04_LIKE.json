@@ -1,0 +1,57 @@
+{
+  "gateId": "G04_LIKE",
+  "status": "pass",
+  "proofs": [
+    {
+      "id": "resolve-pet-before-like",
+      "status": "pass",
+      "description": "Agent resolves pet id to the on-chain record before like.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "prepare-like-transaction",
+      "status": "pass",
+      "description": "Agent prepares a Solana-style like transaction.",
+      "artifacts": [
+        "src/registry.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "prepare-unlike-transaction",
+      "status": "pass",
+      "description": "Agent prepares a Solana-style unlike transaction.",
+      "artifacts": [
+        "src/registry.js",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "safe-signer",
+      "status": "pass",
+      "description": "Agent uses explicit wallet authorization for signer actions.",
+      "artifacts": [
+        "SKILL.md",
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "avoid-duplicate-like",
+      "status": "pass",
+      "description": "Agent avoids duplicate likes under one-like-per-identity semantics.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    },
+    {
+      "id": "confirm-like-state",
+      "status": "pass",
+      "description": "Agent confirms final like count and user-like state after transactions.",
+      "artifacts": [
+        "artifacts/agent-a/transcript.json"
+      ]
+    }
+  ]
+}

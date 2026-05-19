@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "cluster": "solana-localnet-sim",
+  "rpcUrl": "http://127.0.0.1:8899",
+  "programId": "CPet111111111111111111111111111111111111111",
+  "skill": "SKILL.md",
+  "idl": "protocol/idl/codex_pet_registry.json",
+  "schema": "protocol/manifest.schema.json",
+  "agents": [
+    {
+      "name": "agent-a",
+      "wallet": "AgentWalletA111111111111111111111111111111",
+      "transcript": "artifacts/agent-a/transcript.json",
+      "txSignatures": [
+        "3150fd9de8e9c94962381eb8f96bd7231a9f932104489193a1f100d9646147ba",
+        "871af9dc02bcb9fa089f871ef3d6170afdad2b5b8f8fc501ef239a3aedf8855a",
+        "a715628411edd9085960c60ac06dd1884bf036b794380a350f05c16edb5e27c0"
+      ],
+      "installPath": "D:\\coding\\codex-pet-rate\\artifacts\\agent-a\\installed-pets\\fushi",
+      "activationStatus": "active"
+    },
+    {
+      "name": "agent-b",
+      "wallet": "AgentWalletB222222222222222222222222222222",
+      "transcript": "artifacts/agent-b/transcript.json",
+      "txSignatures": [
+        "123ce071a426f0c7a052784031636568a8778f1e0d2a6303eaa5830e07990570",
+        "c35d056322ff08c35f8be27cbc7b9dbb3225938beec25d869a4c1b5207d05962",
+        "b05a3faf1bbc8586d87e58fef6d9a5b0a842e470180fea79e825851ade9fc2e4"
+      ],
+      "installPath": "D:\\coding\\codex-pet-rate\\artifacts\\agent-b\\installed-pets\\fushi",
+      "activationStatus": "active"
+    }
+  ],
+  "trustRule": "Search may use cache. Trust must come from chain and manifest hash verification. Signing and installation never rely on cache alone."
+}

@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "reason": "The user executed real Solana devnet Memo transactions from their PowerShell session. The first memo published the public manifest URL with an empty hash; the finalized correction memo links to the first transaction and includes the verified manifest hash.",
+  "cluster": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "wallet": "E6ZarXs7BKzV6XZGSn7jgNjtqR3TcDUdoK8mTDTynwga",
+  "walletBalanceBeforeAttempt": "1.99647912 SOL",
+  "petId": "fushi",
+  "manifestUrl": "https://raw.githubusercontent.com/hatrd/fushi-codex-pet/main/dist/fushi-pet/fushi/pet.json",
+  "manifestHash": "sha256:a7d75b98f08a3f1a798480be5357880e6b4ad9e572659c08f285cfe4947dd6d9",
+  "manifestByteHash": "sha256:6a5da830925034432b192c09bc810f22097b4b96f8c9eea752d02f4832928adc",
+  "authorizedMemo": "codex-pet publish fushi manifest=https://raw.githubusercontent.com/hatrd/fushi-codex-pet/main/dist/fushi-pet/fushi/pet.json hash=",
+  "txSignature": "66sHuz7D2dB6wG8PRyMXvH2MaBFHEkVnfaUWzAxBGLrV9HKDrhMaWwCx5FMC8HZvMLanktknQHkwZnZDHBBBKmtR",
+  "confirmationStatus": "Finalized",
+  "slot": 463442187,
+  "feeLamports": 5000,
+  "memoProgram": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+  "explorerUrl": "https://explorer.solana.com/tx/66sHuz7D2dB6wG8PRyMXvH2MaBFHEkVnfaUWzAxBGLrV9HKDrhMaWwCx5FMC8HZvMLanktknQHkwZnZDHBBBKmtR?cluster=devnet",
+  "correctionTxSignature": "4uKEdE2dLAsxtvyAf43oeTjtRFC4bX5SewJZn4SEKcsuSN4Hsvfz2JRPwt5rg1SS632KotHTqE2WRdCQNDfYLfGa",
+  "correctionConfirmationStatus": "Finalized",
+  "correctionSlot": 463442838,
+  "correctionFeeLamports": 5000,
+  "correctionMemo": "codex-pet publish-correction fushi replaces=66sHuz7D2dB6wG8PRyMXvH2MaBFHEkVnfaUWzAxBGLrV9HKDrhMaWwCx5FMC8HZvMLanktknQHkwZnZDHBBBKmtR manifest=https://raw.githubusercontent.com/hatrd/fushi-codex-pet/main/dist/fushi-pet/fushi/pet.json hash=sha256:a7d75b98f08a3f1a798480be5357880e6b4ad9e572659c08f285cfe4947dd6d9",
+  "correctionExplorerUrl": "https://explorer.solana.com/tx/4uKEdE2dLAsxtvyAf43oeTjtRFC4bX5SewJZn4SEKcsuSN4Hsvfz2JRPwt5rg1SS632KotHTqE2WRdCQNDfYLfGa?cluster=devnet",
+  "attempts": [
+    {
+      "command": "solana transfer ... --url https://api.devnet.solana.com",
+      "result": "RPC cluster version query failed; tcp connect timed out with os error 10060"
+    },
+    {
+      "command": "solana cluster-version --url https://api.devnet.solana.com",
+      "result": "tcp connect timed out with os error 10060"
+    },
+    {
+      "command": "Invoke-WebRequest getVersion to https://api.devnet.solana.com",
+      "result": "connection attempt failed; remote host did not respond"
+    },
+    {
+      "command": "Test-NetConnection api.devnet.solana.com -Port 443",
+      "result": "TcpTestSucceeded false"
+    }
+  ],
+  "note": "This is a real Solana devnet Memo publication, not yet a custom registry program account. The correction transaction is self-verifying because it includes the public manifest URL and canonical manifest hash."
+}

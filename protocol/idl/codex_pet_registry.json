@@ -1,0 +1,48 @@
+{
+  "version": "0.1.0",
+  "name": "codex_pet_registry",
+  "metadata": {
+    "cluster": "solana-localnet-sim",
+    "programId": "CPet111111111111111111111111111111111111111",
+    "rpcUrl": "http://127.0.0.1:8899"
+  },
+  "instructions": [
+    {
+      "name": "registerPet",
+      "accounts": ["creator", "petRecord", "systemProgram"],
+      "args": ["petId", "manifestUrl", "manifestHash", "updatePolicy"]
+    },
+    {
+      "name": "likePet",
+      "accounts": ["liker", "petRecord", "likeRecord", "systemProgram"],
+      "args": ["petId"]
+    },
+    {
+      "name": "unlikePet",
+      "accounts": ["liker", "petRecord", "likeRecord"],
+      "args": ["petId"]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "PetRecord",
+      "fields": [
+        "petId",
+        "creator",
+        "manifestUrl",
+        "manifestHash",
+        "status",
+        "createdAt",
+        "updatedAt",
+        "likeCount",
+        "installCount",
+        "stakeAmount",
+        "rewardRecipient"
+      ]
+    },
+    {
+      "name": "LikeRecord",
+      "fields": ["petId", "liker", "createdAt"]
+    }
+  ]
+}
